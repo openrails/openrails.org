@@ -1,4 +1,17 @@
-<li class='recent text-primary'><code>T1.6.1-631-g72d111cf6</code> Merge pull request #1275 from cesarBLG/supply-power<br>Power consumption for auxiliary devices<ul><li><code>84be6012</code> Update Source/Orts.Simulation/Simulation/RollingStocks/SubSystems/PowerSupplies/Battery.cs<br>Co-authored-by: Phillip Schlichting <73207352+SteelFill@users.noreply.github.com></li>
+<li class='recent text-primary'><code>T1.6.1-645-g5a5d37013</code> Merge pull request #1266 from peternewell/Steam_Locomotive_Exhaust_Sounds<br>Steam Locomotive Steam Cylinder Exhaust Sounds<ul><li><code>4a21fb78</code> Correct some issues identified</li>
+<li><code>e86af05f</code> Add documentation</li>
+<li><code>9c55f2fb</code> Revert "Correct an issue when regulator is turned off"<br>This reverts commit f095d60fc29fa5b3dee0d1ffddb4cbe7f1333a10.</li>
+<li><code>f095d60f</code> Correct an issue when regulator is turned off</li>
+<li><code>2b5bfa97</code> Remove sound triggers no longer expected to be used</li>
+<li><code>39c150c1</code> Adjustments to triggers</li>
+<li><code>ea3772d6</code> Correct drive wheel rpm calculation</li>
+<li><code>ae03a9d1</code> Add wheel rpm indication</li>
+<li><code>e7dca90a</code> Adjust MEP parameter</li>
+<li><code>42f84c47</code> Correct a negative value</li>
+<li><code>3a4c74be</code> Add steam locomotive MEP trigger</li>
+<li><code>6d7b67f5</code> Add trigger for locomotive drive wheel rpm.</li>
+<li><code>abe96481</code> Initial build for steam cylinder exhaust.</li></ul></li>
+<li class=''><code>T1.6.1-631-g72d111cf6</code> Merge pull request #1275 from cesarBLG/supply-power<br>Power consumption for auxiliary devices<ul><li><code>84be6012</code> Update Source/Orts.Simulation/Simulation/RollingStocks/SubSystems/PowerSupplies/Battery.cs<br>Co-authored-by: Phillip Schlichting <73207352+SteelFill@users.noreply.github.com></li>
 <li><code>19d9b8d7</code> ChargerDieselEngine bounds</li>
 <li><code>a5e5b9d2</code> Do not hardcode number of pantographs</li>
 <li><code>4b786531</code> Fix wrong condition</li>
@@ -11,11 +24,11 @@
 <li><code>d0949a02</code> Auxiliary supply for wagons</li>
 <li><code>4ec2c0a2</code> Source and sink mode for ETS, power vans</li>
 <li><code>685a79a4</code> Power consumption for auxiliary supplies</li></ul></li>
-<li class='recent text-primary'><code>T1.6.1-617-g8ddfedaad</code> Merge pull request #1295 from cesarBLG/multiplayer-switches<br>Fix switch state not synced in MP<ul><li><code>a82bc901</code> Do not print message if request not sent</li>
+<li class=''><code>T1.6.1-617-g8ddfedaad</code> Merge pull request #1295 from cesarBLG/multiplayer-switches<br>Fix switch state not synced in MP<ul><li><code>a82bc901</code> Do not print message if request not sent</li>
 <li><code>a071a3b4</code> Improve descriptions</li>
 <li><code>838befba</code> Restore option for manual switch in MP</li>
 <li><code>ae2b829f</code> Fix switch state not synced in MP</li></ul></li>
-<li class='recent text-primary'><code>T1.6.1-612-gb5645c46b</code> Merge pull request #1296 from twpol/feature/ai-policy<br>Add AI Policy<ul><li><code>7372ffb7</code> Add AI Policy</li></ul></li>
+<li class=''><code>T1.6.1-612-gb5645c46b</code> Merge pull request #1296 from twpol/feature/ai-policy<br>Add AI Policy<ul><li><code>7372ffb7</code> Add AI Policy</li></ul></li>
 <li class=''><code>T1.6.1-610-gdfb5246ca</code> Merge pull request #1293 from twpol/feature/contributing-forum-general-feedback<br>Update forum links to a place outsides can post<ul><li><code>d932328f</code> Update forum links to a place outsides can post</li></ul></li>
 <li class=''><code>T1.6.1-608-g419d506eb</code> Merge pull request #1281 from twpol/feature/fix-fps-help-window<br>Fix for FPS drop when F1/Help window is open<ul><li><code>924f491d</code> Fix for FPS drop when F1/Help window is open<br>XNA code used deferred SpriteBatch and flushed when it needed to change the scissor rectangle, but the MonoGame code used immediate SpriteBatch because the flush hack no longer worked. Unfortunately, immediate SpriteBatch is much worse performing here and we have to go back to deferred but simply End/Begin to "flush" instead.</li></ul></li>
 <li class=''><code>T1.6.1-606-g5c66b0f98</code> Merge pull request #1289 from twpol/feature/fix-size-of-contrib.activityeditor<br>Remove duplicate content to reduce file size<ul><li><code>e14cd1c2</code> Replace large images with tiny images in Activity Editor</li>

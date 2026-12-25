@@ -12,18 +12,18 @@ stable_source:
   bytes: 146241554
 stable_version: 1.6.1
 testing_build:
-  url: https://github.com/openrails/openrails-testing/releases/download/T1.6.1-631-g72d111cf6/Open.Rails.T1.6.1-631-g72d111cf6.zip
-  date: 2026-12-18
-  bytes: 102688585
+  url: https://github.com/openrails/openrails-testing/releases/download/T1.6.1-645-g5a5d37013/Open.Rails.T1.6.1-645-g5a5d37013.zip
+  date: 2026-12-25
+  bytes: 102691534
 testing_source:
-  url: https://github.com/openrails/openrails-testing/releases/download/T1.6.1-631-g72d111cf6/Open.Rails.T1.6.1-631-g72d111cf6.Source.zip
-  date: 2026-12-18
-  bytes: 169776686
+  url: https://github.com/openrails/openrails-testing/releases/download/T1.6.1-645-g5a5d37013/Open.Rails.T1.6.1-645-g5a5d37013.Source.zip
+  date: 2026-12-25
+  bytes: 169777606
 testing_manual:
   url: https://static.openrails.org/files/OpenRails-Testing-Manual.pdf
   date: 2023-02-03
   bytes: 36504088
-testing_version: T1.6.1-631-g72d111cf6
+testing_version: T1.6.1-645-g5a5d37013
 unstable_build:
   url: https://github.com/openrails/openrails-unstable/releases/download/U2026.12.25-1623/Open.Rails.U2026.12.25-1623.zip
   date: 2026-12-25
