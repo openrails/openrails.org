@@ -25,14 +25,14 @@ testing_manual:
   bytes: 36504088
 testing_version: T1.6.1-645-g5a5d37013
 unstable_build:
-  url: https://github.com/openrails/openrails-unstable/releases/download/U2026.12.28-1308/Open.Rails.U2026.12.28-1308.zip
+  url: https://github.com/openrails/openrails-unstable/releases/download/U2026.12.28-2353/Open.Rails.U2026.12.28-2353.zip
   date: 2026-12-28
-  bytes: 35978052
+  bytes: 35978426
 unstable_source:
-  url: https://github.com/openrails/openrails-unstable/releases/download/U2026.12.28-1308/Open.Rails.U2026.12.28-1308.Source.zip
+  url: https://github.com/openrails/openrails-unstable/releases/download/U2026.12.28-2353/Open.Rails.U2026.12.28-2353.Source.zip
   date: 2026-12-28
-  bytes: 107637904
-unstable_version: U2026.12.28-1308
+  bytes: 107638867
+unstable_version: U2026.12.28-2353
 doc_install_en:
   url: https://static.openrails.org/files/OpenRails-Testing-Installation%20Guide%20En.pdf
   date: 2020-09-01
