@@ -1,13 +1,21 @@
-<li class=''><code>T1.6.1-645-g5a5d37013</code> Merge pull request #1266 from peternewell/Steam_Locomotive_Exhaust_Sounds<br>Steam Locomotive Steam Cylinder Exhaust Sounds<ul><li><code>4a21fb78</code> Correct some issues identified</li>
-<li><code>e86af05f</code> Add documentation</li>
-<li><code>9c55f2fb</code> Revert "Correct an issue when regulator is turned off"<br>This reverts commit f095d60fc29fa5b3dee0d1ffddb4cbe7f1333a10.</li>
-<li><code>f095d60f</code> Correct an issue when regulator is turned off</li>
-<li><code>2b5bfa97</code> Remove sound triggers no longer expected to be used</li>
-<li><code>39c150c1</code> Adjustments to triggers</li>
-<li><code>ea3772d6</code> Correct drive wheel rpm calculation</li>
-<li><code>ae03a9d1</code> Add wheel rpm indication</li>
-<li><code>e7dca90a</code> Adjust MEP parameter</li>
-<li><code>42f84c47</code> Correct a negative value</li>
-<li><code>3a4c74be</code> Add steam locomotive MEP trigger</li>
-<li><code>6d7b67f5</code> Add trigger for locomotive drive wheel rpm.</li>
-<li><code>abe96481</code> Initial build for steam cylinder exhaust.</li></ul></li>
+<li class=''><code>T1.6.1-670-gaf2962f52</code> Merge pull request #1290 from rwf-rr/data-logger-steam-units<br>Use system settings for data logger units, including steam loco specific data<ul><li><code>04788c81</code> Rename Consumption to Rate, since it also covers production.</li>
+<li><code>3cb850a9</code> Update manual on data logger units used.</li>
+<li><code>938c25c7</code> Use existing Kg.FromLb() instead of repeating the constant.</li>
+<li><code>6b2ad4eb</code> fix one Power unit, add brake pipe pressure.</li>
+<li><code>42260e5b</code> Use MainPressureUnit from locomotive for all pressure values.<br>The loco uses either the pressure unit from the settings, or the most<br>common pressure unit in the CabView config.<br>Also simplified the code by using a local variable instead of casting<br>when needed.</li>
+<li><code>9f348024</code> Use separate pressure units for steam engine and brake system.<br>This is to preserve the solution. The intent is to make it simple and<br>use the MainPressureUnit from the locomotive for all. Some locomotives<br>have different units for different parts (which does not really make<br>sense).</li>
+<li><code>a3e54d33</code> More fixes for the data logger.<br>* Output header line when train or locomotive changes - the columns and<br>* Change shared header fields (D/E/S) to loco type specific fields. With<br>* Reset the previous-speed field when the logger is started.</li>
+<li><code>0723cc11</code> Add tractive power to the physics data.<br>Using axle power (like for force), as it is also used on the HUD.<br>Diesel and steam also have available power (did not look into<br>electrics). I left these commented out in case we wanted them later.</li>
+<li><code>83976804</code> Use configured units for all logged values.<br>An earlier PR added some configurable units to the Physics data. This<br>commit adds support to use the configured units for all logged data.</li></ul></li>
+<li class=''><code>T1.6.1-660-ga9d5ca252</code> Merge pull request #1305 from rwf-rr/fix-command-replay-part2<br>Fix replay of additional commands that require a car to be identified.<ul><li><code>17a8ec93</code> Add missed TraceWarning to PowerCommand.</li>
+<li><code>370f6e5a</code> Add improved fix for first 3 commands.</li>
+<li><code>b0f7f910</code> Fix replay of pwoer command. Add index to command in log.<br>This is a more optimized fix, which will also be applied to the<br>preceding 3 changes.</li>
+<li><code>adb5c47b</code> Fix replay for ToggleBatterySwitchCommand. Record car index.<br>There also are battery switch commands from CabViews and keyboard<br>entries. Those are handled differently (eg. by PowerSupply vs<br>BatterySwitch), and they apply to all applicable cars.</li>
+<li><code>00af98a7</code> Fix ToggleMUCommand to record loco index, and use it on replay.</li>
+<li><code>19cdca69</code> Fix replay of ConnectElectricTrainSupplyCableCommand.<br>Saving the command did not include a reference to the affected train<br>car.</li></ul></li>
+<li class=''><code>T1.6.1-653-g782154ae0</code> Merge pull request #1308 from rwf-rr/fix-replay-firedoor-steamheat-commands<br>Fix replay of firebox-door and steam-heat commands.<ul><li><code>2f7b417b</code> Remove warning from steam-heat and firebox-door commands.<br>These commands can be triggered from locomotives that do not support<br>them, which would lead to undesired warnings.</li>
+<li><code>1f169a2e</code> Fix replay of firebox and steam-heat commands.<br>These did not have the Receiver set.<br>In addition, the decrease steam-heat command did not set the start time.<br>Lastly, for these two commands, add a warning message when there is no<br>receiver. This should really be done for all commands.</li></ul></li>
+<li class=''><code>T1.6.1-650-gd102e8fae</code> Merge pull request #1301 from SteelFill/wheelslip_protection<br>Thanks Cesar, merging Additional Adhesion Adjustments<ul><li><code>f45d7918</code> Also show adjusted wheel slip threshold on HUD</li>
+<li><code>bd574c29</code> Better handling of slip at very low speed</li>
+<li><code>ab94d013</code> Prevent division by zero in force ramping</li>
+<li><code>3790c72f</code> Only correct for slip when powering, only correct for slide when braking</li></ul></li>
