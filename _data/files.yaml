@@ -26,12 +26,12 @@ testing_manual:
 testing_version: T1.6.1-670-gaf2962f52
 unstable_build:
   url: https://github.com/openrails/openrails-unstable/releases/download/U2026.12.31-2322/Open.Rails.U2026.12.31-2322.zip
-  date: 2026-12-31
-  bytes: 35983232
+  date: 2027-01-02
+  bytes: 35983033
 unstable_source:
   url: https://github.com/openrails/openrails-unstable/releases/download/U2026.12.31-2322/Open.Rails.U2026.12.31-2322.Source.zip
-  date: 2026-12-31
-  bytes: 107651357
+  date: 2027-01-02
+  bytes: 107651992
 unstable_version: U2026.12.31-2322
 doc_install_en:
   url: https://static.openrails.org/files/OpenRails-Testing-Installation%20Guide%20En.pdf
